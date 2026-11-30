@@ -9,7 +9,7 @@
 //     return `Making a cup of ${type} coffee... Enjoy your drink!`;
 // }
 
-// // Arrow functions and how they handle the this
+// // Arrow functions and how they handle the
 // const user = {
 //     name: "Rohan Gupta",
 
