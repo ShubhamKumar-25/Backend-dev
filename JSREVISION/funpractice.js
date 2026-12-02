@@ -9,7 +9,7 @@
 //     return `Making a cup of ${type} coffee... Enjoy your drink!`;
 // }
 
-// Arrow functions and how they handle
+// Arrow functions and how they
 // const user = {
 //     name: "Rohan Gupta",
 
@@ -43,7 +43,6 @@ class Gaadi {
     constructor(naam) {
         this.naam = naam;
     }
-
     chalo() {
         return `${this.naam} chal rahi hai...`;
     }
