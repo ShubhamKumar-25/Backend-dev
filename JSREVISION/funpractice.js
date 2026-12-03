@@ -21,7 +21,6 @@
 //         console.log(`Hello, my name is ${this.name}`)
 //     }
 // }
-
 // user.sayHelloRegular(); 
 // user.sayHellowArrow();
 
