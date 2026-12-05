@@ -8,3 +8,8 @@ app.post("/users", (req, res) => {
   users.push(user);
   res.json(user);
 });
+
+// READ All
+app.get("/users", (req, res) => {
+  res.json(users);
+});
