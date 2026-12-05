@@ -1,3 +1,11 @@
+
+// get
+// post
+// put
+// patch
+// delete 
+// These are the HTTP methods used in RESTful APIs to perfrom CRUD operations.
+
 // CREATE
 app.post("/users", (req, res) => {
   const user = {
@@ -13,3 +21,4 @@ app.post("/users", (req, res) => {
 app.get("/users", (req, res) => {
   res.json(users);
 });
+
