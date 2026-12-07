@@ -1,4 +1,3 @@
-
 // get
 // post
 // put
@@ -31,7 +30,7 @@ app.get("/users/:id", (req, res) => {
   res.json(user);
 });
 
-// UPDATE
+// UPDATE data
 app.put("/users/:id", (req, res) => {
   const user = users.find(u => u.id == req.params.id);
 
