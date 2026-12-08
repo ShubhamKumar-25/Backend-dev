@@ -39,3 +39,10 @@ app.put("/users/:id", (req, res) => {
   user.name = req.body.name;
   res.json(user);
 });
+
+// DELETE
+app.delete("/users/:id", (req, res) => {
+  users = users.filter(u => u.id != req.params.id);
+
+  res.json({ message: "User deleted" });
+});
