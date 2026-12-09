@@ -40,6 +40,18 @@ app.put("/users/:id", (req, res) => {
   res.json(user);
 });
 
+// Patch 
+app.patch("/users/:id", (req, res) => {
+  const user = users.find(u => u.id == req.params.id);
+  if (!user) {
+    return res.status(404).json({ message: "User not found" });
+  }
+  if (req.body.name) {
+    user.name = req.body.name;
+  }
+  res.json(user);
+});
+
 // DELETE
 app.delete("/users/:id", (req, res) => {
   users = users.filter(u => u.id != req.params.id);
