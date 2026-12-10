@@ -35,6 +35,13 @@ const users = [
         age: 21,
         email: "rahul.gupta@example.com",
         city: "New Delhi"
+    },
+    {
+        id: 6,
+        name: "Anjali Singh",
+        age: 27,
+        email: "anjali.singh@example.com",
+        city: "Hyderabad"
     }
 ]
 
