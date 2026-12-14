@@ -34,3 +34,14 @@ function outer() {
     inner();
 }
 outer();
+
+// this in JavaScript
+const person = {
+    name: "Rohan Gupta",
+    age: 22,
+    city: "Mumbai",
+    greet: function(){
+        console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
+    }
+}
+person.greet();
