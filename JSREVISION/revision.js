@@ -20,3 +20,17 @@ for(let i=0; i<user.length; i++){
     }
 }
 console.log(result);
+
+// Scope chain
+const a = 10;
+function outer() {
+    const b = 20;
+    function inner() {
+        const c = 30;
+        console.log(c);
+        console.log(b);
+        console.log(a);
+    }
+    inner();
+}
+outer();
