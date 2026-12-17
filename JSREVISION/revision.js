@@ -56,5 +56,19 @@ function createCounter() {
 }
 
 const counter = createCounter();
-console.log(counter()); // 1
-console.log(counter()); // 2
+console.log(counter());
+console.log(counter());
+
+// Promise
+const messagePromise = new Promise((resolve, reject) => {
+    const success = true;
+
+    if (success) {
+        resolve("Promise fulfilled successfully.");
+    } else {
+        reject(new Error("Promise rejected."));
+    }
+});
+messagePromise
+    .then((message) => console.log(message))
+    .catch((error) => console.error(error.message));
