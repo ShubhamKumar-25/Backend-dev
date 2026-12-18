@@ -1,20 +1,20 @@
 
 // Write a program to filter the users whose age is greater than 27 and store them in a new array.
 const user = [
-    {name: "Rohan Gupta", age: 22, city: "Mumbai"},
-    {name: "Virat Kohli", age: 37, city: "Bangalore"},
-    {name: "Rohit Sharma", age: 30, city: "Delhi"},
-    {name: "Rishabh Pant", age: 25, city: "Chennai"},
-    {name: "Hardik Pandya", age: 28, city: "Kolkata"},
-    {name: "Jasprit Bumrah", age: 29, city: "Hyderabad"},
-    {name: "Shikhar Dhawan", age: 35, city: "Pune"},
-    {name: "KL Rahul", age: 26, city: "Jaipur"},
-    {name: "Ravindra Jadeja", age: 32, city: "Ahmedabad"},
-    {namw: "Yuzvendra Chahal", age: 24, city: "Lucknow"}
+    { name: "Rohan Gupta", age: 22, city: "Mumbai" },
+    { name: "Virat Kohli", age: 37, city: "Bangalore" },
+    { name: "Rohit Sharma", age: 30, city: "Delhi" },
+    { name: "Rishabh Pant", age: 25, city: "Chennai" },
+    { name: "Hardik Pandya", age: 28, city: "Kolkata" },
+    { name: "Jasprit Bumrah", age: 29, city: "Hyderabad" },
+    { name: "Shikhar Dhawan", age: 35, city: "Pune" },
+    { name: "KL Rahul", age: 26, city: "Jaipur" },
+    { name: "Ravindra Jadeja", age: 32, city: "Ahmedabad" },
+    { namw: "Yuzvendra Chahal", age: 24, city: "Lucknow" }
 ]
 let result = [];
-for(let i=0; i<user.length; i++){
-    if(user[i].age > 27){
+for (let i = 0; i < user.length; i++) {
+    if (user[i].age > 27) {
         result.push(user[i]);
 
     }
@@ -40,7 +40,7 @@ const person = {
     name: "Rohan Gupta",
     age: 22,
     city: "Mumbai",
-    greet: function(){
+    greet: function () {
         console.log(`Hello, my name is ${this.name} and I am ${this.age} years old.`);
     }
 }
@@ -49,7 +49,7 @@ person.greet();
 // Closure
 function createCounter() {
     let count = 0;
-    return function() {
+    return function () {
         count++;
         return count;
     };
@@ -59,7 +59,6 @@ const counter = createCounter();
 console.log(counter());
 console.log(counter());
 
-// Promise
 const messagePromise = new Promise((resolve, reject) => {
     const success = true;
 
