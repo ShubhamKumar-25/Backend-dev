@@ -59,6 +59,9 @@ const counter = createCounter();
 console.log(counter());
 console.log(counter());
 
+
+//promise
+
 const messagePromise = new Promise((resolve, reject) => {
     const success = true;
 
