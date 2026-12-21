@@ -74,3 +74,26 @@ const messagePromise = new Promise((resolve, reject) => {
 messagePromise
     .then((message) => console.log(message))
     .catch((error) => console.error(error.message));
+
+
+    // 
+    function step1(callback) {
+    setTimeout(() => {
+        console.log("Step 1: Paani ubla");
+        callback();
+    }, 1000);
+}
+
+function step2(callback) {
+    setTimeout(() => {
+        console.log("Step 2: Chai patti dali");
+        callback();
+    }, 1000);
+}
+
+// Intervewer ko dikhao ki ye kitna andar khinchta ja raha hai (Callback Hell)
+step1(() => {
+    step2(() => {
+        console.log("Step 3: Chai tayar!");
+    });
+});
