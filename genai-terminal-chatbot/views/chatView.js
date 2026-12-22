@@ -5,6 +5,8 @@ const rl = readline.createInterface({
     output: process.stdout
 })
 
+let chatClosed = false;
+
 // Display a welcome message
 function welcomeMessage(){
     console.log("\n======================");
@@ -16,6 +18,10 @@ function welcomeMessage(){
 // Take input from user and display Ai response
 function getUserInput(){
     return new Promise((resolve) => {
+        if (chatClosed || rl.closed) {
+            resolve(null);
+            return;
+        }
         rl.question('You: ', (answer) => {
             resolve(answer);
         });
@@ -29,6 +35,7 @@ function showAiResponse(response){
 
 // Close the readline interface
 function closeChat(){
+    chatClosed = true;
     console.log("Thank you for using the GenAI Terminal Chatbot. Goodbye!");
     rl.close();
 }

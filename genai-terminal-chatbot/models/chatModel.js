@@ -1,9 +1,13 @@
 const Groq = require('groq-sdk');
 require('dotenv').config();
 
-const groq = new Groq({
-    apikey: process.env.GROQ_API_KEY
-});
+const apiKey = process.env.GROQ_API_KEY;
+
+if (!apiKey) {
+    throw new Error("GROQ_API_KEY is missing. Add it to the .env file.");
+}
+
+const groq = new Groq({ apiKey });
 
 async function getAiResponse(userMessage){
     try{
@@ -22,11 +26,11 @@ async function getAiResponse(userMessage){
             temperature: 0.7,
             max_tokens: 1024
         });
-        return response.choices[0]?.messages[0]?.content || "No response from AI.";
+        return response.choices[0]?.message?.content || "No response from AI.";
     }
     catch(error){
-        console.error("Error fetching AI response:", error.messages);
-        return "something went wrong, please try again later.";
+        console.error("Error fetching AI response:", error.message);
+        return "Something went wrong, please try again later.";
     }
 }
 

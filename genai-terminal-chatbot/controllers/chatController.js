@@ -13,6 +13,10 @@ async function startChat() {
     while(true){
         // Get user input
         const userMessage = await getUserInput();
+
+        if (userMessage === null) {
+            break;
+        }
         
         // Cheack exit condition
         if(userMessage.toLowerCase().trim() === "exit"){
@@ -21,7 +25,7 @@ async function startChat() {
         }
 
         // check empty input
-        if(userMessage.trim()){
+        if(!userMessage.trim()){
             console.log("Please enter a valid message.\n");
             continue;
         }
