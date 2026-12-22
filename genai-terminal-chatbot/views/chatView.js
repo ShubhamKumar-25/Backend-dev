@@ -5,3 +5,37 @@ const rl = readline.createInterface({
     output: process.stdout
 })
 
+// Display a welcome message
+function welcomeMessage(){
+    console.log("\n======================");
+    console.log("Welcome to the GenAI Terminal Chatbot!");
+    console.log("======================\n");
+    console.log("Type 'exit' to quit the chatbot.\n");
+}
+
+// Take input from user and display Ai response
+function getUserInput(){
+    return new Promise((resolve) => {
+        rl.question('You: ', (answer) => {
+            resolve(answer);
+        });
+    });
+}
+
+// Display AI response
+function showAiResponse(response){
+    console.log(`AI: ${response}\n`);
+}
+
+// Close the readline interface
+function closeChat(){
+    console.log("Thank you for using the GenAI Terminal Chatbot. Goodbye!");
+    rl.close();
+}
+
+module.exports = {
+    welcomeMessage,
+    getUserInput,
+    showAiResponse,
+    closeChat
+}
