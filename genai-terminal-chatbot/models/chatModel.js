@@ -22,7 +22,7 @@ async function getAiResponse(userMessage){
                     content: userMessage
                 }
             ],
-            model: 'openai/gpt-oss-20b',
+            model: process.env.GROQ_API_MODEL || 'openai/gpt-oss-20b',
             temperature: 0.7,
             max_tokens: 1024
         });
