@@ -20,3 +20,23 @@ function outer(){
 }
 const myPocket = outer();
 myPocket();
+
+
+// Promise
+const myPromise = new Promise((resolve, reject) => {
+    let delivered = false;
+    if (delivered) {
+        resolve("Package delivered successfully!");
+    } else {
+        reject("Package not delivered.");
+    }
+});
+myPromise.then((data) => {
+    console.log(data);
+})
+.catch((error) => {
+    console.log(error);
+})
+.finally(() => {
+    console.log("Thank you for using our delivery service.");
+});
