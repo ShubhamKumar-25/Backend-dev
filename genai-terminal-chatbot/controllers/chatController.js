@@ -5,41 +5,37 @@ const {
     getUserInput,
     showAiResponse,
     closeChat
-}  = require('../views/chatView');
-
+} = require('../views/chatView');
 
 async function startChat() {
     welcomeMessage();
-    while(true){
+    
+    while (true) {
         // Get user input
         const userMessage = await getUserInput();
-
         if (userMessage === null) {
             break;
         }
-        
-        // Cheack exit condition
-        if(userMessage.toLowerCase().trim() === "exit"){
-            closeChat();
+        const message = userMessage.trim();
+        // Check exit condition
+        if (message.toLowerCase() === "exit") {
             break;
         }
-
-        // check empty input
-        if(!userMessage.trim()){
+        // Check empty input
+        if (!message) {
             console.log("Please enter a valid message.\n");
             continue;
         }
-
-        // Get AI response
-        console.log("\nAI is thinking...\n");
-        const aiResponse = await getAiResponse(userMessage);
-
-        // Display AI response
-        showAiResponse(aiResponse);
+        try {
+            console.log("\nAI is thinking...\n");
+            const aiResponse = await getAiResponse(message);
+            showAiResponse(aiResponse);
+        } catch (error) {
+            console.error("AI response nahi mila:", error.message, "\n");
+        }
     }
+    closeChat();
 }
-
 module.exports = {
     startChat
-}
-
+};
