@@ -1,62 +1,73 @@
-const company = "Microsoft";
-function employee(){
-    let name = "Rohan Gupta";
+// const company = "Microsoft";
+// function employee(){
+//     let name = "Rohan Gupta";
 
-    function intro(){
-        console.log(company);
-        console.log(name);
-    }
-    return intro();
+//     function intro(){
+//         console.log(company);
+//         console.log(name);
+//     }
+//     return intro();
+// }
+// employee();
+
+
+// // Closure
+// function outer(){
+//     let money = 1000;
+//     return function inner(){
+//         console.log(money);
+//     }
+// }
+// const myPocket = outer();
+// myPocket();
+
+
+// // Promise
+// const myPromise = new Promise((resolve, reject) => {
+//     let delivered = false;
+//     if (delivered) {
+//         resolve("Package delivered successfully!");
+//     } else {
+//         reject("Package not delivered.");
+//     }
+// });
+// myPromise.then((data) => {
+//     console.log(data);
+// })
+// .catch((error) => {
+//     console.log(error);
+// })
+// .finally(() => {
+//     console.log("Thank you for using our delivery service.");
+// });
+
+// // promise using setTimeout
+// function fetchData(){
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             resolve("Data fetched successfully!");
+//         }, 2000);
+//     });
+// }
+
+// fetchData()
+// .then((data) => {
+//     console.log(data);
+// })
+// .catch((error) => {
+//     console.log(error);
+// })
+// .finally(() => {
+//     console.log("Data fetching process completed.");
+// })
+
+// Another ways of Promise
+function orderCoffee() {
+    return Promise.resolve("Coffee ordered successfully!");
 }
-employee();
 
-
-// Closure
-function outer(){
-    let money = 1000;
-    return function inner(){
-        console.log(money);
-    }
-}
-const myPocket = outer();
-myPocket();
-
-
-// Promise
-const myPromise = new Promise((resolve, reject) => {
-    let delivered = false;
-    if (delivered) {
-        resolve("Package delivered successfully!");
-    } else {
-        reject("Package not delivered.");
-    }
-});
-myPromise.then((data) => {
-    console.log(data);
-})
-.catch((error) => {
-    console.log(error);
-})
-.finally(() => {
-    console.log("Thank you for using our delivery service.");
-});
-
-// promise using setTimeout
-function fetchData(){
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            resolve("Data fetched successfully!");
-        }, 2000);
-    });
-}
-
-fetchData()
+orderCoffee()
 .then((data) => {
     console.log(data);
 })
-.catch((error) => {
-    console.log(error);
-})
-.finally(() => {
-    console.log("Data fetching process completed.");
-})
+
