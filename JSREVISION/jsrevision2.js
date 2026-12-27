@@ -40,3 +40,23 @@ myPromise.then((data) => {
 .finally(() => {
     console.log("Thank you for using our delivery service.");
 });
+
+// promise using setTimeout
+function fetchData(){
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve("Data fetched successfully!");
+        }, 2000);
+    });
+}
+
+fetchData()
+.then((data) => {
+    console.log(data);
+})
+.catch((error) => {
+    console.log(error);
+})
+.finally(() => {
+    console.log("Data fetching process completed.");
+})
