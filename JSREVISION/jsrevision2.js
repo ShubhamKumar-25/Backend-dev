@@ -62,12 +62,21 @@
 // })
 
 // Another ways of Promise
-function orderCoffee() {
-    return Promise.resolve("Coffee ordered successfully!");
+// function orderCoffee() {
+//     return Promise.resolve("Coffee ordered successfully!");
+// }
+
+// orderCoffee()
+// .then((data) => {
+//     console.log(data);
+// })
+
+// Promise Using async and await
+function getUser(){
+    return Promise.resolve("User fetched Successfully");
 }
-
-orderCoffee()
-.then((data) => {
+async function showUser(){
+    const data = await getUser();
     console.log(data);
-})
-
+}
+showUser();
