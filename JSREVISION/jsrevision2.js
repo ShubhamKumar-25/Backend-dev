@@ -72,11 +72,26 @@
 // })
 
 // Promise Using async and await
-function getUser(){
-    return Promise.resolve("User fetched Successfully");
+// function getUser(){
+//     return Promise.resolve("User fetched Successfully");
+// }
+// async function showUser(){
+//     const data = await getUser();
+//     console.log(data);
+// }
+// showUser();
+
+// async await and promise using timeout
+function fetchUser(){
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            resolve("Hey, Rohan How are you.....")
+        }, 2000)
+    })
 }
-async function showUser(){
-    const data = await getUser();
-    console.log(data);
+
+async function User(){
+    const data1 = await fetchUser();
+    console.log(data1);
 }
-showUser();
+User();
