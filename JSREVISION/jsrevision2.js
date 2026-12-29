@@ -82,16 +82,25 @@
 // showUser();
 
 // async await and promise using timeout
-function fetchUser(){
-    return new Promise((resolve, reject) => {
-        setTimeout(() => {
-            resolve("Hey, Rohan How are you.....")
-        }, 2000)
-    })
-}
+// function fetchUser(){
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             resolve("Hey, Rohan How are you.....")
+//         }, 2000)
+//     })
+// }
 
-async function User(){
-    const data1 = await fetchUser();
-    console.log(data1);
-}
-User();
+// async function User(){
+//     const data1 = await fetchUser();
+//     console.log(data1);
+// }
+// User();
+
+// Event Loop
+console.log("1");
+
+setTimeout(() => {
+    console.log("Done");
+}, 5000);
+
+console.log("2");
