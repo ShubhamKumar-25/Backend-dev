@@ -2,6 +2,8 @@
 // function employee(){
 //     let name = "Rohan Gupta";
 
+const { use } = require("react");
+
 //     function intro(){
 //         console.log(company);
 //         console.log(name);
@@ -97,10 +99,21 @@
 // User();
 
 // Event Loop
-console.log("1");
+// console.log("1");
 
-setTimeout(() => {
-    console.log("Done");
-}, 5000);
+// setTimeout(() => {
+//     console.log("Done");
+// }, 5000);
 
-console.log("2");
+// console.log("2");
+
+// this 
+const user = {
+    name: "Rohan Gupta",
+    city: "Motihari",
+    age: 22,
+    greet: function(){
+        console.log(this.name);
+    }
+}
+user.greet();
